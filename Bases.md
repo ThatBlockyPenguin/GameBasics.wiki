@@ -6,7 +6,7 @@ Together, they provide extra functionality for your LibGDX game. Here are the ut
 - Singleton main classes, with a `getInstance()` method
 - Automatic screen clearing (of any colour)
 - `preRender()` and `postRender()` methods for running logic before and after rendering
-- A simple yet smart events system
+- A simple yet powerful events system
 - Automatic disposing of screens when `hide()` is called (or not, if that's what you'd rather).
 
 ## How to use:
