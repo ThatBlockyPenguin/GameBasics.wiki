@@ -3,10 +3,11 @@ In GameBasics, there are two "Base" classes. These are [GameBase](https://github
 Together, they provide extra functionality for your LibGDX game. Here are the utilities provided:
 
 - Minimum window size
-- Singleton main classes
+- Singleton main classes, with a `getInstance()` method
 - Automatic screen clearing (of any colour)
 - `preRender()` and `postRender()` methods for running logic before and after rendering
 - A simple yet smart events system
+- Automatic disposing of screens when `hide()` is called (or not, if that's what you'd rather).
 
 ## How to use:
 
