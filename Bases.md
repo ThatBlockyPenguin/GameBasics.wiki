@@ -10,7 +10,7 @@ Together, they provide extra functionality for your LibGDX game. Here are the ut
 
 ## How to use:
 
-Instead of your main class extending ApplicationAdapter or Game, or implementing ApplicationListener, extend [GameBase](https://github.com/ThatBlockyPenguin/GameBasics/blob/master/core/src/main/java/com/blockypenguin/gamebasicslib/base/GameBase.java).
+Instead of your main class extending ApplicationAdapter or Game, or implementing ApplicationListener, have it extend [GameBase](https://github.com/ThatBlockyPenguin/GameBasics/blob/master/core/src/main/java/com/blockypenguin/gamebasicslib/base/GameBase.java).
 
 
 If you choose to use [GameBase](https://github.com/ThatBlockyPenguin/GameBasics/blob/master/core/src/main/java/com/blockypenguin/gamebasicslib/base/GameBase.java), regular Screens won't work with your game, you'll need to have your screens extend [ScreenBase](https://github.com/ThatBlockyPenguin/GameBasics/blob/master/core/src/main/java/com/blockypenguin/gamebasicslib/base/ScreenBase.java).
