@@ -1,4 +1,4 @@
-GameBasics adds three classes for holding values of more than one object. These are the Tuple, the Triple, and the Quadruple. If you want to store to integers, lets say `x` and `y`, you could create a Tuple to store them like so:
+GameBasics adds three classes for holding values of more than one object. These are the Tuple, the Triple, and the Quadruple. If you want to store two integers, lets say `x` and `y`, you could create a Tuple to store them like so:
 ```
 int x = 4;
 int y = 2;
